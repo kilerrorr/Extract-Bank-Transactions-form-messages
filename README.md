@@ -28,7 +28,7 @@ Step 3
 
 -Search for Repeat with Each -> search for Get Contents of URL and place in between the Repeat with Each if not done automatically.
 
--Inside the Get contents remove the variable that is in blue and insert this "http://[YOUR_LAPTOP_IP]:5000/transaction" -> set the Method to POST.
+-Inside the Get contents remove the variable that is in blue and insert this "http://YOUR_LAPTOP_IP:5000/transaction" -> set the Method to POST.
 
 -Open the Headers and add a new header -> in the Key write "Content-Type" and in the Text "application/json" -> Request Body set JSON.
 
